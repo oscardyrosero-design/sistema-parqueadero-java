@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora con funciones JS</title>
+
+  <style>
+    body{
+      font-family: Arial;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      background:#222;
+      color:white;
+    }
+
+    .box{
+      background:#333;
+      padding:20px;
+      border-radius:10px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      width:220px;
+    }
+
+    input, button{
+      padding:8px;
+      font-size:16px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <input id="n1" type="number" placeholder="Número 1">
+  <input id="n2" type="number" placeholder="Número 2">
+
+  <button onclick="operar('sumar')">Sumar</button>
+  <button onclick="operar('restar')">Restar</button>
+  <button onclick="operar('multiplicar')">Multiplicar</button>
+  <button onclick="operar('dividir')">Dividir</button>
+</div>
+
+<script>
+  function operar(operacion) {
+    const n1 = parseFloat(document.getElementById('n1').value);
+    const n2 = parseFloat(document.getElementById('n2').value);
+    let resultado;
+
+    switch (operacion) {
+      case 'sumar':
+        resultado = n1 + n2;
+        break;
+      case 'restar':
+        resultado = n1 - n2;
+        break;
+      case 'multiplicar':
+        resultado = n1 * n2;
+        break;
+      case 'dividir':
+        resultado = n1 / n2;
+        break;
+    }
+
+    alert(`El resultado es: ${resultado}`);
+  }
+</script>
+
+</body>
+</html>cd "C:\Users\oscar\OneDrive\Documents\Programacion"
+git remote set-url origin https://github.com/UCC-cod/Programacion2610.git
+git remote -vcd "C:\Users\oscar\OneDr
